@@ -1,0 +1,36 @@
+/* Voice Notes Plugin Styles */
+
+.voice-notes-recording-modal {
+}
+
+.voice-notes-recording-indicator {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #e03c3c;
+  display: inline-block;
+}
+
+.voice-notes-preview-modal {
+}
+
+.voice-notes-note-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.voice-notes-note-card .voice-notes-card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.voice-notes-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+}

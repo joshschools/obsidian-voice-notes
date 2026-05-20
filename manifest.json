@@ -1,0 +1,10 @@
+{
+  "id": "voice-notes",
+  "name": "Voice Notes",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Record voice notes and transcribe them into structured Obsidian notes using Groq and Claude",
+  "author": "Josh Schools",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
